@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>secret walang clue</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #ffc0cb, #ffe4ec);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      color: #5a2a3a;
+      overflow: hidden;
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .envelope, .letter, .playlist {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      margin: auto;
+    }
+
+    .envelope {
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .envelope:hover {
+      transform: scale(1.05);
+    }
+
+    .letter, .playlist {
+      display: none;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff6f91;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff3e6c;
+    }
+
+    .song {
+      background: #fff0f5;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 15px;
+    }
+
+    iframe {
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    /* 💖 Floating hearts */
+    .heart {
+      position: absolute;
+      bottom: -20px;
+      color: #ff4d6d;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 0; }
+      10% { opacity: 1; }
+      100% { transform: translateY(-110vh); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- 💌 Envelope -->
+  <div class="envelope" onclick="openMail()" id="envelope">
+    <h2>open mo ples</h2>
+    <h3>pls na :(</h3>
+    <p>click mu</p>
+  </div>
+
+  <!-- 💌 Letter -->
+  <div class="letter" id="letter">
+    <h1>happy birthday, ulan!</h1>
+
+    <p>first of all, happy birthday!! i hope you'll have a great day today hehe</p>
+
+    <p>
+     i honestly don't know kung ano ilalagay ko here since this is a first for me. aware naman na u na i like u ganern ganern and 
+     im sorry i've been trying to keep my distance nakaraan, not because i don't care lam mu naman yan, 
+     but bcs i dont wanna make things harder for either of us or maybe for me lang
+    </p>
+
+    <p>
+      but even then, i'm really glad i met u last year ganern ganern. and like even if we don't have all the time in the world, 
+      i want it to mean something. i think i'll stay a little longer than i think i should, and spend every seconds happier w u
+    </p>
+
+    <p>
+     i js found it funny na nickname ko sau sa IG is ulan, but u honestly feel like the sun that shines when it starts to get gloomy and cloudy
+    </p>
+
+    <p>
+      so yuhh, i hope today gives u warmth, soft moments, and reasons to smileeee. u always deserve it naman
+    </p>
+
+    <p>
+      i was supposed to do smth more than this and give u a gift pero SOMEONE (clue: bff mo) wouldn't cooperate kaya eto na lang. sorry if it's so simple, 
+      i'm not that skilled for complicated coding, some things here need ko pa tutorial hehe and the last time i made smth like this was 
+      for computer class nung grade 6 huhuhu (hello world hahahahahaha)
+    </p>
+
+    <p>happy birthday ulit!!!! 💞💞</p>
+
+    <!-- 🎧 BUTTON -->
+    <button onclick="showSongs()">i have something else for u pa </button>
+  </div>
+
+  <!-- 🎧 SONGS -->
+  <div class="playlist" id="playlist">
+    <h2>songs/lyrics that remind me of u :P</h2>
+
+<div class="song">
+  <p><b>When you love someone</b></p>
+  <p>“I want to be helpful to you even just a little bit”</p>
+  <a href="https://youtu.be/qWQ1xOfUNYQ?t=95" target="_blank">
+    click mu ^-^
+  </a>
+  <p>idk this just feels like how i wanna be for u</p>
+</div>
+
+<div class="song">
+  <p><b>Nandito Na</b></p>
+  <p>“pag aalayan ka ng mga kanta na matagal na, ikaw sakin pinakamaganda”</p>
+  <a href="https://youtu.be/SAHpjieuhRs?t=43" target="_blank">
+    click mu ^-^
+  </a>
+  <p>this one i think explains itself</p>
+</div>
+
+<div class="song">
+  <p><b>XO</b></p>
+  <p>“i'll even pluck the moon, the sun for you, just say the word”</p>
+  <a href="https://youtu.be/FPDYeRk2PO8?t=64" target="_blank">
+    click mu ^-^
+  </a>
+  <p>siyempre andito rin fav mo kala mo ah</p>
+</div>
+
+<div class="song">
+  <p><b>When You're Gone</b></p>
+  <p>“i don't wanna know what it's like when you're gone for good”</p>
+  <a href="https://youtu.be/tp4fUH2E8uc?t=46" target="_blank">
+    click mu ^-^
+  </a>
+  <p>this one scares me a little</p>
+</div>
+
+<div class="song">
+  <p><b>Voiceless</b></p>
+  <p>“i wish you well at a place where i'm not by your side”</p>
+  <a href="https://youtu.be/mLujariVSJs?t=189" target="_blank">
+    click mu ^-^
+  </a>
+  <p>even if it ends up like this, i still mean everything i said</p>
+</div>
+
+<div class="song">
+  <p><b>Diwata</b></p>
+  <p>“panaginip lang kita kaya gusto kong antukin”</p>
+  <a href="https://youtu.be/9QcIo20wok0?t=173" target="_blank">
+    click mu ^-^
+  </a>
+  <p>basta ayan hehe</p>
+</div>
+
+<div class="song">
+  <p><b>July</b></p>
+  <p>“you know i could spend hours sitting watching you move, im still here”</p>
+  <a href="https://youtu.be/VbqFjfPb0tQ?t=93" target="_blank">
+    click mu ^-^
+  </a>
+  <p>i think this is the most “me” one</p>
+</div>
+
+</div>
+
+<div style="margin-top: 30px;">
+  <button onclick="showFinalMail()">pls only click this after mo icheck yung nasa top neto</button>
+</div>
+
+<div id="finalMail" style="display:none; margin-top:20px;">
+  <div class="song">
+    <h3>final message</h3>
+
+    <p>
+      if you’re reading this, thank you for staying until the end
+    </p>
+
+    <p>
+      idk if i told u the reason why i like u, but if not yet then eto... it's more on the fact na u're like the complete opposite of me ykyk. 
+      u're confident, cool, dgaf, u have a fun personality na super bet ko lalalala pero ofc minsan nakakasakit ka 🙄🙄🙄🙄
+    </p>
+
+    <p>
+      i’m really glad i met you, ulan. even if things are complicated minsan,
+      i hope u know u matter to me din
+    </p>
+
+    <p>
+      i hope this simple thing somehow made u feel special huhu
+    </p>
+
+    <p>
+      happy birthday again!!
+    </p>
+  </div>
+</div>
+
+<script>
+  function openMail() {
+    document.getElementById("envelope").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+  }
+
+  function showSongs() {
+    document.getElementById("letter").style.display = "none";
+    document.getElementById("playlist").style.display = "block";
+    document.body.style.height = "auto";
+    document.body.style.overflow = "auto";
+  }
+
+  function showFinalMail() {
+    document.getElementById("finalMail").style.display = "block";
+  }
+
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💖";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+  }
+
+  setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
